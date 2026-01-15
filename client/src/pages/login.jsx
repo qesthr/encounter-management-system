@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import '../css/login.css';
 
 export default function LoginPage() {
     const [email, setEmail] = useState('');
